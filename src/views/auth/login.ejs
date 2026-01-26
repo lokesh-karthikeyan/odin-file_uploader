@@ -1,0 +1,35 @@
+<%- include('../partials/header.ejs', title) %>
+
+<main>
+  <div class="form-container">
+    <h2>Login</h2>
+    <form action="/auth/login" method="POST" class="form">
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input id="email" type="email" name="email" placeholder="Email Address" required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input id="password" type="password" name="password" placeholder="Password" required>
+      </div>
+
+      <% if (locals.errors && errors.length) { %>
+        <div class="error-messages">
+          <ul>
+            <% errors.forEach(error => { %>
+              <li><%= error.msg %></li>
+            <% }) %>
+          </ul>
+        </div>
+      <% } %>
+
+      <div class="form-group submit-container">
+        <p>Don’t have an account? <a href="/auth/signup">Sign up</a></p>
+        <button type="submit" class="submit">Login</button>
+      </div>
+    </form>
+  </div>
+</main>
+
+<%- include('../partials/footer.ejs') %>
