@@ -1,0 +1,84 @@
+.folder-list, .file-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+  width: 100%;
+}
+
+.folder-list li, .file-list li {
+  background: var(--color-card);
+  margin: 0.4rem 0;
+  padding: 0.6rem 1rem;
+  border-radius: 0.4em;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 6px;
+  transition: background 0.3s ease;
+}
+
+.folder-list li a, .file-list li a {
+  color: var(--color-text);
+  font-weight: 500;
+  display: inline-flex;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.folder-list li:hover, .file-list li:hover {
+  background: var(--color-accent-hover);
+}
+
+.folder-list li:hover a, .file-list li:hover a, .folder-list li:hover .link-button {
+  color: var(--color-bg);
+  background: var(--color-accent-hover);
+}
+
+.folder-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-bg);
+  padding: 0.6rem 1rem;
+  border-radius: 0.4em;
+  margin: 0.4rem 0;
+}
+
+.folder-row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.folder-actions {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.folder-actions a {
+  color: var(--color-accent);
+  font-size: 0.9rem;
+}
+
+.folder-actions a:hover,
+.link-button:hover {
+  background: var(--color-accent--hover);
+  color: var(--color-bg);
+  border-radius: 0.3em;
+  padding: 0.2em 0.4em;
+}
+
+.card {
+  width: 100%;
+  max-width: 60%;
+  margin: 0 auto;
+  padding: 2em;
+  border-radius: 0.5em;
+  background: #cbcbc4;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
