@@ -38,6 +38,10 @@
   padding-top: 1.3em;
 }
 
+.submit-container.align__right {
+  justify-content: end;
+}
+
 .submit {
   padding: 0.5em 2.5em;
   cursor: pointer;
