@@ -1,0 +1,22 @@
+<h2>Files</h2>
+<ul class="file-list">
+  <% if (files && files.length > 0) { %>
+    <% files.forEach(function(file) { %>
+      <li class="file-item">
+        <div class="file-left">
+          <img src="<%= file.signedUrl %>" alt="thumbnail" class="file-thumb">
+          <div class="file-name"><%= file.name %></div>
+        </div>
+
+        <div class="file-actions">
+          <a href="<%= file.signedUrl %>" download class="btn-download">Download</a>
+          <form action="/files/<%= file.id %>/delete" method="POST">
+            <button type="submit" class="btn-delete">Delete</button>
+          </form>
+        </div>
+      </li>
+    <% }) %>
+  <% } else { %>
+    <li>No files found</li>
+  <% } %>
+</ul>
