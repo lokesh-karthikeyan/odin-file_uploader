@@ -1,15 +1,4 @@
-# odin-file_uploader
+# The Odin Project - File Uploader
 
-To install dependencies:
-
-```bash
-bun install
-```
-
-To run:
-
-```bash
-bun run index.ts
-```
-
-This project was created using `bun init` in bun v1.2.20. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+A simple file management app built with **Bun**, **Express**, **Prisma**, and **Supabase Storage**.  
+It focuses on authentication, folder navigation, and secure file handling with signed URLs.
