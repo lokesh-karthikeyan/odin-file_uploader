@@ -1,0 +1,13 @@
+<%- include('../partials/header.ejs', { title }) %>
+
+<main>
+  <%- include('../partials/folderForm.ejs', { 
+        formTitle: 'Edit Folder', 
+        action: '/files/folders/' + folder.id + '/edit', 
+        buttonText: 'Update', 
+        folderName: folder.name, 
+        errors: errors 
+      }) %>
+</main>
+
+<%- include('../partials/footer.ejs') %>
