@@ -1,0 +1,11 @@
+<%- include('../partials/header.ejs', { title }) %>
+
+<main>
+  <div class="card">
+    <%- include('../partials/breadcrumbs.ejs', { breadcrumbs: breadcrumbs }) %>
+    <%- include('../partials/folders.ejs', { folders: children }) %>
+    <%- include('../partials/files.ejs', { files: files }) %>
+  </div>
+</main>
+
+<%- include('../partials/footer.ejs') %>
