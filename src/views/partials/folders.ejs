@@ -1,0 +1,21 @@
+<h2>Folders</h2>
+<ul class="folder-list">
+  <% if (folders && folders.length > 0) { %>
+    <% folders.forEach(function(folder) { %>
+      <li class="folder-item">
+        <div class="folder-row">
+          <a href="/files/folders/<%= folder.id %>"><%= folder.name %></a>
+          <div class="folder-actions">
+            <a href="/files/folders/<%= folder.id %>/edit">Edit</a>
+            <form action="/files/folders/<%= folder.id %>/delete" method="POST">
+              <button type="submit" class="link-button">Delete</button>
+            </form>
+            <a href="/files/folders/<%= folder.id %>/share">Share</a>
+          </div>
+        </div>
+      </li>
+    <% }) %>
+  <% } else { %>
+    <li>No folders found</li>
+  <% } %>
+</ul>
