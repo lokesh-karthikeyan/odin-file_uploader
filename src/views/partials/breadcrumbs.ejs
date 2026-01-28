@@ -1,0 +1,16 @@
+<nav class="breadcrumbs">
+  <% if (breadcrumbs && breadcrumbs.length > 0) { %>
+    <a href="/">Home</a>
+    <% breadcrumbs.forEach(function(crumb, index) { %>
+      <span class="separator">›</span>
+      <% if (index === breadcrumbs.length - 1) { %>
+        <span><%= crumb.name %></span>
+      <% } else { %>
+        <a href="/files/folders/<%= crumb.id %>"><%= crumb.name %></a>
+      <% } %>
+    <% }) %>
+  <% } else { %>
+    Home
+  <% } %>
+</nav>
+<hr class="separator" />
